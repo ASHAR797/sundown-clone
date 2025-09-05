@@ -1,0 +1,1 @@
+let elemImg = document.querySelector("#elem-img")
